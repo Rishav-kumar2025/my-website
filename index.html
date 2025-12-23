@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design </title>
+    <!-- ------------CSS---------- -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ---------------Font Awesome------------ -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- ---------------Bootstrap CDN----------------- -->
+
+    <!-- <link rel = "stylesheet" href ="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css"> -->
+</head>
+
+<body>
+    <!-- background -->
+    <section class="header">
+
+        <nav>
+            <a href="index.html"><img src="eduford_img/logo.png"></a>
+
+
+            <!-- anchor tag -->
+
+
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hidemenu()"></i>
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">COURSE</a></li>
+                    <li><a href="#">BLOG</a></li>
+                    <li><a href="#">CONTECT</a></li>
+
+
+                </ul>
+
+            </div>
+            <i class="fa fa-bars" onclick="showmenu()"></i>
+        </nav>
+        <!-- peragrapgh -->
+
+        <div class="text-box">
+            <h1>World's Biggest University </h1>
+            <p>making website is now one of the easiest things in the world. you
+                just need to the learn HTML, CSS,<br> JAVAscript and you are good to go.
+            </p>
+            <!-- bttn -->
+            <a href="" class="hero-btn">Visit Us To Know More </a>
+        </div>
+    </section>
+
+    <!------------------Javascript Toggle Menu------------------------>
+    <script>
+
+        var navLinks = document.getElementById("navLinks");
+
+
+        function showmenu() {
+            navLinks.style.right = "0";
+        }
+
+        function hidemenu() {
+            navLinks.style.right = "";
+        }
+
+
+    </script>
+
+    <!-- ----------about university---------- -->
+    <!-- 
+    <section class="About">
+        <div class="university">
+            <h2> About University</h2>
+
+            <div class="about2">
+                <div class ="about-col"></div>
+                <img src="campus2.jpg" class="img">
+                <p> As a residental-cum-affiliating state university it can boast of a rich academic legacy, illustrious alumni, experienced, qualified and dedicated faculty members, transparent, effective and responsive administrative set up, state-of-the art library, Wi-Fi campus, ample career growth opportunities for its students, advanced research facilities and a vibrant and safe campus. With its cherished goal of nourishing creative talent and scientific temper among its students and sensitizing them to larger socio-economic and political realities, the University aspires to contribute meaningfully to regional and national development.</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- course -->
+    <section class="course">
+        <h1 class="Offer">Course We Offer</h1>
+        <p>lorem ipsum dolornsit amet,nconsecteture adipicing elit.</p>
+
+        <!-- row -->
+
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>An intermediate degree offer typically refers to admission into an undergraduate bachelor's degree
+                    program after completing a 12th-grade education. This offer provides a path to specialized careers
+                    in fields like Medicine, Engineering, Technology, Business, and the Arts, with options including
+                    Bachelor of Science (B.Sc.), Bachelor of Commerce (B.Com.), Bachelor of Technology (B.Tech.),
+                    Bachelor of Computer Applications (BCA), Bachelor of Arts (BA), and more. The specific courses
+                    available often depend on the 12th-grade stream chosen by the student (Science, Commerce, or Arts).
+                </p>
+            </div>
+
+            <div class="course-col ">
+                <h3>Degree</h3>
+                <p> offer include congratulatory phrases, acknowledgments of hard work, and wishes for future success.
+                    Examples are "Congratulations on your well-deserved success," "Your hard work paid off," "The world
+                    doesn't know what's coming," and "This is just the beginning of an amazing chapter". You can also
+                    incorporate formal sentiments or short, punchy messages, depending on the tone of the offer. </p>
+            </div>
+
+            <div class="course-col ">
+                <h3>Post Graduation</h3>
+                <p> degree offer should highlight specialized expertise, enhanced career opportunities, increased
+                    earning potential, and professional network growth, explaining how advanced knowledge gained through
+                    a master's degree or other postgraduate program leads to specialized skill sets, career advancement,
+                    and a stronger market presence. A compelling offer should emphasize the practical value and tangible
+                    benefits of continuing education in a specific field. </p>
+            </div>
+        </div>
+        <!---------campus----- -->
+        <section class="campus">
+            <h1>Our Globle campus</h1>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.aut dolore voluptatibus voluptatem, placeat
+                ipsam harum voluptates.</p>
+
+            <div class="row 1">
+                <div class="campus-col">
+                    <img src="campus.avif">
+                    <div class="layer">
+                        <h3>ALIGRAH</h3>
+                    </div>
+                </div>
+
+                <div class="campus-col">
+                    <img src="eduford_img/newyork.png">
+                    <div class="layer">
+                        <h3>ALIGRAH</h3>
+                    </div>
+                </div>
+
+                <div class="campus-col">
+                    <img src="eduford_img/washington.png">
+                    <div class="layer">
+                        <h3>ALIGRAH</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- -------------Facilities---------->
+
+        <section class="Facilities">
+            <h1> Our Facilities</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. minima ipsa aut deleniti? Earum porro laborum
+                quas labore.</p>
+
+
+            <div class="row">
+                <div class="Facilities-col">
+                    <img src="eduford_img/library.png" class="facilities-img">
+                    <h3>World Class library</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. minima ipsa aut deleniti? Earum porro
+                        laborum quas labore.</p>
+                </div>
+
+                <div class="Facilities-col">
+                    <img src="eduford_img/basketball.png" class="facilities-img">
+                    <h3>Largest Play Ground</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. minima ipsa aut deleniti? Earum porro
+                        laborum quas labore.</p>
+                </div>
+
+                <div class="Facilities-col">
+                    <img src="eduford_img/cafeteria.png" class="facilities-img">
+                    <h3>Tasty And Healthy</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. minima ipsa aut deleniti? Earum porro
+                        laborum quas labore.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ----------testimonials------------->
+
+        <section class="testimonials">
+            <h1>What Our Student Says</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. minima ipsa aut deleniti? Earum porro laborum
+                quas labore.</p>
+
+
+            <div class="row">
+                <div class="testimonials-col">
+                    <img src="eduford_img/user1.jpg">
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni assumenda cumque officiis
+                            exercitationem, tempore libero saepe nulla dolores veniam vel, ipsam earum eum perferendis
+                            sit eligendi! Autem ipsam tempore delectus!</p>
+                        <h3>RISHAV KUMAR</h3>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                </div>
+
+                <div class="testimonials-col">
+                    <img src="eduford_img/user2.jpg">
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni assumenda cumque officiis
+                            exercitationem, tempore libero saepe nulla dolores veniam vel, ipsam earum eum perferendis
+                            sit eligendi! Autem ipsam tempore delectus!</p>
+                        <h3>ABHAY SINGH</h3>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+    </section>
+
+    <!-- -------------Call To Action-------------- -->
+    <section class="cta">
+        <h1>Enroll For Our Various Online Course<br> Anywhere From The World</h1>
+        <a href="" class="hero-btn">Contect Us</a>
+    </section>
+
+
+    <!-- ---------------Footer------------- -->
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p> lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, beatae temporibus itaque atque labore<br>
+            molestiae? Neque eum praesentium maiores optio architecto obcaecati, odio, quasi nihil perspiciatis in
+            voluptatibus dolorem vel!</p>
+
+        <div class="icons">
+
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+        </div>
+
+        <p>Made With <i class="fa-regular fa-heart"></i></i>Easy Tutorials</p>
+
+    </section>
+
+
+
+
+    </section>
+
+</body>
+
+</html>
